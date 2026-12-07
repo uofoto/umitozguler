@@ -1216,7 +1216,7 @@
 
         <div class="space-y-1.5">
           <h4 class="font-bold text-xs font-display" style="color:var(--ink);">4. Verilerinizin Saklanması ve Sorumluluğunuz</h4>
-          <p class="text-[11px] leading-relaxed" style="color:var(--ink-soft);">Namaz kayıtlarınız, favorileriniz ve tercihleriniz yalnızca kullandığınız cihazda (tarayıcının IndexedDB/localStorage depolama alanında) saklanır; herhangi bir sunucuya gönderilmez. Tarayıcı verilerini/önbelleğini temizlemeniz, farklı bir cihaz veya tarayıcı kullanmanız ya da Uygulamayı kaldırmanız hâlinde bu kayıtlar kalıcı olarak kaybolabilir. Kayıtlarınızı korumak için Uygulama içindeki yedekleme (JSON dışa aktarma) özelliğini düzenli olarak kullanmak tamamen sizin sorumluluğunuzdadır; Hak Sahibi, cihazınızda oluşan veri kayıplarından sorumlu tutulamaz.</p>
+          <p class="text-[11px] leading-relaxed" style="color:var(--ink-soft);">Namaz kayıtlarınız, favorileriniz ve tercihleriniz varsayılan olarak kullandığınız cihazda (tarayıcının IndexedDB/localStorage depolama alanında) saklanır ve Hak Sahibine ait merkezi bir sunucuya gönderilmez. İsteğe bağlı olarak Google Drive yedekleme özelliğini etkinleştirdiğinizde, yedek dosyanız yalnızca sizin onayladığınız kendi Google Drive hesabınızdaki uygulama klasörüne (`appDataFolder`) yazılır; ayrıca manüel JSON yedekleme/paylaşma ile dosyanızı cihazınıza (Dosyalarım, Drive, Mail vb.) kaydedebilirsiniz. Tarayıcı verilerini/önbelleğini temizlemeniz, farklı bir cihaz veya tarayıcı kullanmanız ya da Uygulamayı kaldırmanız hâlinde cihazdaki kayıtlar silinebilir. Kayıtlarınızı korumak için Google Drive veya JSON yedekleme özelliklerini düzenli kullanmak sizin sorumluluğunuzdadır; Hak Sahibi, cihazınızda veya bulut hesabınızda oluşan veri kayıplarından sorumlu tutulamaz.</p>
         </div>
 
         <div class="space-y-1.5">
@@ -1263,7 +1263,7 @@
 
         <div class="space-y-1.5">
           <h4 class="font-bold text-xs font-display" style="color:var(--ink);">4. Data Storage and Your Responsibility</h4>
-          <p class="text-[11px] leading-relaxed" style="color:var(--ink-soft);">Your prayer records, favorites, and preferences are stored only on the device you use (in the browser's IndexedDB/localStorage) and are never sent to any server. Clearing your browser data/cache, switching devices or browsers, or uninstalling the App may permanently erase these records. It is entirely your responsibility to regularly use the in-app backup (JSON export) feature to protect your records; the Rights Holder cannot be held responsible for data loss occurring on your device.</p>
+          <p class="text-[11px] leading-relaxed" style="color:var(--ink-soft);">Your prayer records, favorites, and preferences are stored by default on the device you use (in the browser's IndexedDB/localStorage) and are not sent to any central server belonging to the Rights Holder. If you choose to enable Google Drive backup, your backup file is written solely to the app folder (`appDataFolder`) inside your own Google Drive account with your permission; you can also manually export/share a JSON backup file (e.g., to Files, Drive, or Mail). Clearing your browser data/cache, switching devices or browsers, or uninstalling the App may erase local records. It is your responsibility to regularly use Google Drive or JSON backup features to protect your records; the Rights Holder cannot be held responsible for data loss occurring on your device or cloud account.</p>
         </div>
 
         <div class="space-y-1.5">
@@ -1321,7 +1321,7 @@
 
         <div class="space-y-1.5">
           <h4 class="font-bold text-xs font-display" style="color:var(--ink);">2. Topladığımız Veriler</h4>
-          <p class="text-[11px] leading-relaxed" style="color:var(--ink-soft);">Uygulama herhangi bir hesap/üyelik sistemi kullanmaz ve kişisel verilerinizi hiçbir sunucuya göndermez. Namaz kayıtlarınız, favori camileriniz, notlarınız, hatıra fotoğraflarınız ve tercihleriniz yalnızca kullandığınız cihazın tarayıcısında (IndexedDB/localStorage) saklanır. Hak Sahibi bu verilere erişemez, göremez ya da merkezi bir yerde toplayamaz.</p>
+          <p class="text-[11px] leading-relaxed" style="color:var(--ink-soft);">Uygulama merkezi bir hesap/üyelik sistemi kullanmaz ve verilerinizi Hak Sahibine ait bir sunucuya göndermez. Namaz kayıtlarınız, favori camileriniz, notlarınız, hatıra fotoğraflarınız ve tercihleriniz tarayıcınızda (IndexedDB/localStorage) tutulur. İsteğe bağlı olarak Google Drive yedeklemeyi açtığınızda, yedek verileriniz yalnızca kendi Google Drive hesabınızdaki uygulama verisi klasörüne (`drive.appdata` / `appDataFolder`) kaydedilir ve geri yüklenir; ayrıca manüel JSON yedekleme ile dosyanızı cihazınıza indirip paylaşabilirsiniz. Hak Sahibi bu verilere erişemez, göremez ya da merkezi bir sunucuda toplamaz.</p>
         </div>
 
         <div class="space-y-1.5">
@@ -1378,7 +1378,7 @@
 
         <div class="space-y-1.5">
           <h4 class="font-bold text-xs font-display" style="color:var(--ink);">2. Data We Collect</h4>
-          <p class="text-[11px] leading-relaxed" style="color:var(--ink-soft);">The App does not use any account/membership system and does not send your personal data to any server. Your prayer records, favorite mosques, notes, memory photos, and preferences are stored only in your device's browser (IndexedDB/localStorage). The Rights Holder cannot access, view, or centrally collect this data.</p>
+          <p class="text-[11px] leading-relaxed" style="color:var(--ink-soft);">The App does not use a central account/membership system and does not send your data to any server owned by the Rights Holder. Your prayer records, favorite mosques, notes, memory photos, and preferences are stored in your device's browser (IndexedDB/localStorage). If you opt in to Google Drive backup, your backup data is saved to and restored from the application data folder (`drive.appdata` / `appDataFolder`) inside your own Google Drive account; you can also manually export and share a JSON backup file. The Rights Holder cannot access, view, or centrally collect this data.</p>
         </div>
 
         <div class="space-y-1.5">

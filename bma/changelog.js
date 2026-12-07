@@ -29,6 +29,19 @@
 
 window.APP_CHANGELOG = [
   {
+    id: 'google-drive-ve-manuel-json-yedekleme',
+    date: '2026-12-08T00:15:00',
+    icon: '☁️',
+    title: 'Google Drive Yedekleme ve Manüel JSON Yedek / Geri Yükleme',
+    desc: 'Kayıtlarınızı kendi Google Drive hesabınızdaki uygulama alanına (appDataFolder) yedekleyebilir veya buluttan geri çekebilirsiniz. Hesap girmeden manüel .json yedeği alıp (Dosyalarım, Drive, Mail vb. ile paylaşarak) dilediğiniz zaman cihazdaki yedeği manüel olarak geri yükleyebilirsiniz.',
+    details: [
+      'Google Drive (appDataFolder) üzerinden buluta yedekleme ve buluttan indirme desteği eklendi',
+      'Hesap girişi gerektirmeden manüel .json yedek alma ve paylaşma seçeneği eklendi',
+      'Eski veya temizlenmiş cihazlar için "Cihazdaki yedeği manüel olarak ekle" ile JSON geri yükleme eklendi',
+      'Gizlilik Politikası ve Kullanım Şartları metinleri Google Drive ve manüel JSON yedeklemeye göre güncellendi'
+    ]
+  },
+  {
     id: 'dinamik-tema-vakit-mevsim',
     date: '2026-07-31T10:30:00',
     icon: '🌇',
