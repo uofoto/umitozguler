@@ -300,6 +300,7 @@
           } catch (e3) {}
           if (typeof updateBackupStatusUI === 'function') updateBackupStatusUI();
           hideBackupReminder();
+          if (typeof window.scheduleCloudBackup === 'function') window.scheduleCloudBackup();
           showToast(addedCount > 0 ? `${addedCount} kayıt geri yüklendi.` : "Yedekte yeni kayıt bulunamadı.", "success");
         } catch (err) {
           showToast("Bu dosya geçerli bir yedek dosyası değil.", "error");

@@ -832,6 +832,20 @@
 
           <div class="settings-row">
             <div class="flex items-center space-x-2.5">
+              <div class="settings-icon" style="background:rgba(168,86,49,0.1); color:var(--brick);"><i class="fa-solid fa-file-import"></i></div>
+              <div>
+                <p class="text-[11px] font-bold" style="color:var(--ink);">Cihazdaki yedeği manüel olarak ekle</p>
+                <p class="text-[9.5px]" style="color:var(--ink-faint);">Daha önce indirdiğin .json yedeğini geri yükle</p>
+              </div>
+            </div>
+            <label class="text-[10px] font-bold px-3 py-1.5 rounded-lg flex-shrink-0 cursor-pointer" style="background:var(--paper-deep); color:var(--ink-soft);">
+              Seç
+              <input type="file" accept=".json,application/json" class="hidden" onchange="importBackup(this)">
+            </label>
+          </div>
+
+          <div class="settings-row">
+            <div class="flex items-center space-x-2.5">
               <div class="settings-icon" style="background:rgba(21,90,76,0.1); color:var(--teal-700);"><i class="fa-solid fa-clock-rotate-left"></i></div>
               <div>
                 <p class="text-[11px] font-bold" style="color:var(--ink);">Silinen Camiler</p>
