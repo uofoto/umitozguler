@@ -20,6 +20,7 @@
         localStorage.setItem(BACKUP_CHANGES_KEY, String(n));
       } catch (e) {}
       if (typeof window.maybeShowBackupReminder === 'function') window.maybeShowBackupReminder();
+      if (typeof window.scheduleCloudBackup === 'function') window.scheduleCloudBackup();
     }
     function getBackupStatus() {
       let lastAt = 0, changes = 0;
