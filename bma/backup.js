@@ -185,7 +185,7 @@
       }
       return migrated;
     }
-    window.exportBackup = function() {
+    window.exportBackup = async function() {
       try {
         const payload = {
           app: "Bursa Manevi Atlası",
@@ -197,16 +197,35 @@
           mosqueRatings: JSON.parse(localStorage.getItem('manevi-atlas-ratings') || '{}'),
           visits: visitsData
         };
-        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const jsonText = JSON.stringify(payload, null, 2);
+        const stamp = new Date().toISOString().slice(0, 10);
+        const fileName = `bursa-manevi-atlas-yedek-${stamp}.json`;
+        const blob = new Blob([jsonText], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
-        const stamp = new Date().toISOString().slice(0, 10);
         a.href = url;
-        a.download = `bursa-manevi-atlas-yedek-${stamp}.json`;
+        a.download = fileName;
         document.body.appendChild(a);
         a.click();
         a.remove();
-        URL.revokeObjectURL(url);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+
+        try {
+          if (typeof File === 'function' && navigator.share && navigator.canShare) {
+            const shareFile = new File([jsonText], fileName, { type: 'application/json' });
+            if (navigator.canShare({ files: [shareFile] })) {
+              await navigator.share({
+                files: [shareFile],
+                title: 'Bursa Manevi Atlası Yedeği',
+                text: `Bursa Manevi Atlası JSON yedeği (${stamp})`
+              });
+            }
+          }
+        } catch (shareErr) {
+          if (shareErr && shareErr.name === 'AbortError') {
+            // Paylaşım penceresi kapatıldı; dosya zaten cihazda indirildi
+          }
+        }
         try {
           localStorage.setItem('manevi-atlas-last-backup-at', String(Date.now()));
           localStorage.setItem('manevi-atlas-unbacked-changes', '0');
